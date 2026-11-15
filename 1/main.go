@@ -6,7 +6,7 @@ func main() {
 	fmt.Println(modPow(29, 7, 33))
 	x := new(int)
 	y := new(int)
-	fmt.Println(GCD(3, 55, x, y), *x, *y)
+	fmt.Println(GCD(2, 55, x, y), *x, *y)
 	fmt.Println(inverse(11, 40))
 }
 
