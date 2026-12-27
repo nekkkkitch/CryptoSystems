@@ -12,6 +12,7 @@ type Shamir struct {
 
 func (s *Shamir) SetPublic(p int) {
 	s.Modulus = p
+	slog.Info("modulus", "p", s.Modulus)
 }
 
 func (s *Shamir) SetText(text string) {

@@ -8,7 +8,7 @@ import (
 func TestCypher(t *testing.T) {
 	var s Shamir
 	text := "123"
-	s.SetPublic(103)
+	s.SetPublic(1009)
 	s.SetText(text)
 	c1 := 7
 	d1 := s.GetD(c1)
